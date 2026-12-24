@@ -1,0 +1,5 @@
+catalog.json
+reports/
+schematics/
+__pycache__/
+*.pyc

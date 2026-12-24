@@ -1,0 +1,157 @@
+{
+  "tools": [
+    {
+      "brand": "Acme Tools",
+      "model": "AT-100 Framing Nailer",
+      "category": "Pneumatic nailer (sample)",
+      "schematic": "",
+      "notes": "Fictional sample tool. Wear items: item 12 driver blade, item 18 bumper.",
+      "parts": [
+        {
+          "item": "1",
+          "part": "AT100-001",
+          "desc": "Housing screw M5x16",
+          "qty": 4,
+          "cross": ""
+        },
+        {
+          "item": "5",
+          "part": "AT100-005",
+          "desc": "Head valve spring",
+          "qty": 1,
+          "cross": ""
+        },
+        {
+          "item": "9",
+          "part": "AT100-009",
+          "desc": "Cylinder O-ring",
+          "qty": 1,
+          "cross": "OR-EX-101"
+        },
+        {
+          "item": "12",
+          "part": "AT100-012",
+          "desc": "Driver blade assembly",
+          "qty": 1,
+          "cross": "RE-EX-112"
+        },
+        {
+          "item": "15",
+          "part": "AT100-015",
+          "desc": "Main piston",
+          "qty": 1,
+          "cross": "RE-EX-115"
+        },
+        {
+          "item": "18",
+          "part": "AT100-018",
+          "desc": "Piston bumper",
+          "qty": 1,
+          "cross": "RE-EX-118"
+        },
+        {
+          "item": "21",
+          "part": "AT100-021",
+          "desc": "Trigger valve kit",
+          "qty": 1,
+          "cross": ""
+        },
+        {
+          "item": "24",
+          "part": "AT100-024",
+          "desc": "Magazine spring",
+          "qty": 1,
+          "cross": ""
+        }
+      ]
+    },
+    {
+      "brand": "Acme Tools",
+      "model": "AT-55 Coil Nailer",
+      "category": "Pneumatic nailer (sample)",
+      "schematic": "",
+      "notes": "Fictional sample tool with cross-references on wear parts.",
+      "parts": [
+        {
+          "item": "3",
+          "part": "AT55-003",
+          "desc": "Nose cover",
+          "qty": 1,
+          "cross": ""
+        },
+        {
+          "item": "7",
+          "part": "AT55-007",
+          "desc": "Feed pawl",
+          "qty": 1,
+          "cross": ""
+        },
+        {
+          "item": "11",
+          "part": "AT55-011",
+          "desc": "Bumper",
+          "qty": 1,
+          "cross": "RE-EX-211"
+        },
+        {
+          "item": "14",
+          "part": "AT55-014",
+          "desc": "Main piston unit",
+          "qty": 1,
+          "cross": "RE-EX-214"
+        },
+        {
+          "item": "17",
+          "part": "AT55-017",
+          "desc": "O-ring, cylinder cap",
+          "qty": 2,
+          "cross": "OR-EX-217"
+        }
+      ]
+    },
+    {
+      "brand": "Generic Motors",
+      "model": "GM-160 Engine",
+      "category": "Small engine (sample)",
+      "schematic": "",
+      "notes": "Fictional sample engine. Shows the catalog works beyond nailers.",
+      "parts": [
+        {
+          "item": "2",
+          "part": "GM160-002",
+          "desc": "Air filter element",
+          "qty": 1,
+          "cross": ""
+        },
+        {
+          "item": "6",
+          "part": "GM160-006",
+          "desc": "Spark plug",
+          "qty": 1,
+          "cross": ""
+        },
+        {
+          "item": "10",
+          "part": "GM160-010",
+          "desc": "Recoil starter assembly",
+          "qty": 1,
+          "cross": ""
+        },
+        {
+          "item": "13",
+          "part": "GM160-013",
+          "desc": "Throttle return spring",
+          "qty": 1,
+          "cross": ""
+        },
+        {
+          "item": "16",
+          "part": "GM160-016",
+          "desc": "Carburetor gasket set",
+          "qty": 1,
+          "cross": ""
+        }
+      ]
+    }
+  ]
+}
